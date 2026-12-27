@@ -1,0 +1,51 @@
+incident_id,timestamp,incident_type,severity,source_ip,description,status
+I042,2026-12-20 09:01:00,Suspicious Login,Medium,91.199.212.52,Login from unknown location,Resolved
+I036,2026-12-20 09:50:00,Malware Alert,Critical,91.199.212.52,Suspicious file execution,Blocked
+I047,2026-12-20 10:30:00,Brute Force,High,103.45.67.89,Multiple failed login attempts,Investigating
+I017,2026-12-20 15:37:00,Data Exfiltration,Critical,185.220.101.5,Abnormal outbound data transfer detected,Resolved
+I007,2026-12-20 16:40:00,Suspicious Login,Medium,91.199.212.52,Login from unknown location,Resolved
+I031,2026-12-20 17:33:00,Brute Force,High,185.220.101.5,Multiple failed login attempts,Resolved
+I028,2026-12-20 21:37:00,Data Exfiltration,Critical,192.168.1.90,Abnormal outbound data transfer detected,Open
+I046,2026-12-21 02:56:00,Brute Force,High,185.220.101.5,Multiple failed login attempts,Resolved
+I040,2026-12-22 06:27:00,Suspicious Login,Medium,91.199.212.52,Login from unknown location,Open
+I032,2026-12-22 15:25:00,Suspicious Login,Medium,172.16.0.14,Login from unknown location,Open
+I024,2026-12-22 17:05:00,Data Exfiltration,Critical,192.168.1.90,Abnormal outbound data transfer detected,Blocked
+I044,2026-12-22 19:30:00,Brute Force,High,185.220.101.5,Multiple failed login attempts,Open
+I016,2026-12-22 20:28:00,Impossible Travel,High,45.155.205.10,Login from two distant locations within minutes,Open
+I022,2026-12-23 07:40:00,Data Exfiltration,Critical,192.168.1.90,Abnormal outbound data transfer detected,Blocked
+I029,2026-12-23 08:52:00,Impossible Travel,High,172.16.0.14,Login from two distant locations within minutes,Investigating
+I018,2026-12-23 14:46:00,Malware Alert,Critical,192.168.1.55,Suspicious file execution,Open
+I013,2026-12-23 14:50:00,Port Scanning,High,91.199.212.52,Unusual network scanning activity,Open
+I015,2026-12-23 14:59:00,Brute Force,High,91.199.212.52,Multiple failed login attempts,Blocked
+I011,2026-12-23 17:07:00,Port Scanning,High,185.220.101.5,Unusual network scanning activity,Open
+I021,2026-12-23 17:27:00,Unauthorized Access,Critical,192.168.1.90,Repeated unauthorized access attempts,Resolved
+I035,2026-12-23 18:08:00,Impossible Travel,High,192.168.1.55,Login from two distant locations within minutes,Blocked
+I048,2026-12-23 22:15:00,Suspicious Login,Medium,192.168.1.90,Login from unknown location,Investigating
+I034,2026-12-23 22:26:00,Unauthorized Access,Critical,192.168.1.55,Repeated unauthorized access attempts,Resolved
+I027,2026-12-24 02:09:00,Malware Alert,Critical,103.45.67.89,Suspicious file execution,Open
+I050,2026-12-24 02:39:00,Port Scanning,High,91.199.212.52,Unusual network scanning activity,Resolved
+I045,2026-12-24 06:14:00,Impossible Travel,High,91.199.212.52,Login from two distant locations within minutes,Investigating
+I002,2026-12-24 10:33:00,Impossible Travel,High,45.155.205.10,Login from two distant locations within minutes,Blocked
+I038,2026-12-24 13:16:00,Port Scanning,High,103.45.67.89,Unusual network scanning activity,Blocked
+I005,2026-12-24 13:42:00,Data Exfiltration,Critical,91.199.212.52,Abnormal outbound data transfer detected,Open
+I004,2026-12-24 13:55:00,Unauthorized Access,Critical,172.16.0.14,Repeated unauthorized access attempts,Investigating
+I039,2026-12-24 18:57:00,Brute Force,High,91.199.212.52,Multiple failed login attempts,Resolved
+I033,2026-12-24 23:07:00,Impossible Travel,High,192.168.1.90,Login from two distant locations within minutes,Open
+I001,2026-12-24 23:32:00,Unauthorized Access,Critical,185.220.101.5,Repeated unauthorized access attempts,Resolved
+I012,2026-12-25 00:59:00,Suspicious Login,Medium,45.155.205.10,Login from unknown location,Open
+I030,2026-12-25 04:24:00,Suspicious Login,Medium,185.220.101.5,Login from unknown location,Resolved
+I049,2026-12-25 05:01:00,Impossible Travel,High,172.16.0.14,Login from two distant locations within minutes,Open
+I003,2026-12-25 06:14:00,Suspicious Login,Medium,45.155.205.10,Login from unknown location,Resolved
+I020,2026-12-25 06:58:00,Suspicious Login,Medium,45.155.205.10,Login from unknown location,Resolved
+I006,2026-12-25 07:15:00,Malware Alert,Critical,192.168.1.55,Suspicious file execution,Open
+I041,2026-12-25 11:21:00,Unauthorized Access,Critical,103.45.67.89,Repeated unauthorized access attempts,Open
+I026,2026-12-25 14:26:00,Unauthorized Access,Critical,192.168.1.55,Repeated unauthorized access attempts,Open
+I025,2026-12-25 14:45:00,Brute Force,High,103.45.67.89,Multiple failed login attempts,Resolved
+I037,2026-12-25 14:58:00,Brute Force,High,91.199.212.52,Multiple failed login attempts,Resolved
+I023,2026-12-25 15:26:00,Brute Force,High,185.220.101.5,Multiple failed login attempts,Investigating
+I009,2026-12-25 16:10:00,Data Exfiltration,Critical,185.220.101.5,Abnormal outbound data transfer detected,Investigating
+I014,2026-12-25 16:42:00,Impossible Travel,High,172.16.0.14,Login from two distant locations within minutes,Open
+I019,2026-12-25 19:36:00,Impossible Travel,High,91.199.212.52,Login from two distant locations within minutes,Investigating
+I043,2026-12-25 21:16:00,Brute Force,High,192.168.1.55,Multiple failed login attempts,Blocked
+I008,2026-12-26 00:15:00,Data Exfiltration,Critical,192.168.1.55,Abnormal outbound data transfer detected,Open
+I010,2026-12-26 04:21:00,Malware Alert,Critical,192.168.1.55,Suspicious file execution,Investigating

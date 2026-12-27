@@ -1,0 +1,10 @@
+
+access_id,username,role,resource,access_level,access_status
+A001,admin,Administrator,Server,Full,Granted
+A002,sneha,Analyst,Dashboard,Read,Granted
+A003,rahul,User,Database,Read,Granted
+A004,guest,Guest,Admin Panel,Full,Denied
+A005,user01,User,Server,Full,Denied
+A006,sneha,Analyst,Security Logs,Read,Granted
+A007,user02,User,Database,Write,Denied
+A008,admin,Administrator,Database,Full,Granted
