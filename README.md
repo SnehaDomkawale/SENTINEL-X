@@ -1,15 +1,10 @@
-# SENTINEL-X: Agentic AI-Driven Cyber Defence with Adaptive Zero Trust Enforcement
+# SENTINEL-X
 
-## Architecture
-`Synthetic Datasets` → `FastAPI + Keycloak (Member 2)` → `LangGraph AI Agents (Member 1)` → `OPA Policy Engine (Member 2)` → `Streamlit Dashboard (Member 3)`
+**Agentic AI-Driven Cyber Defence with Adaptive Zero Trust Enforcement**
 
-## Project Structure
-- `dashboard/` — Streamlit SOC dashboard (`app.py`), anomaly detector (`detector.py`), AI analysis helper (`ai_agent.py`)
-- `datasets/` — Synthetic CSV datasets and generator (`generate_data.py`)
-- `tests/` — Automated Streamlit integration tests (`test_app.py`)
-- `evaluate.py` — Performance and latency evaluation script
+SENTINEL-X is an end-to-end cybersecurity monitoring platform that integrates automated anomaly detection, agentic AI threat analysis, and dynamic Zero Trust policy enforcement within a real-time Security Operations Center (SOC) dashboard.
 
-## Quick Start
-1. **Generate Synthetic Data**
-   ```bash
-   python datasets/generate_data.py
+## System Architecture
+
+```text
+Synthetic Datasets → FastAPI + Keycloak → LangGraph AI Agents → OPA Policy Engine → Streamlit Dashboard
